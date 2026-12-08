@@ -6,7 +6,7 @@ const SITE_CONFIG = {
   logoAssetBase: "assets/loogo",
   siteName: "DigiQuest",
   tagline: "Portal Pembelajaran • SMA Santa Maria Surabaya",
-  defaultDob: "01122026",
+  defaultDob: "09122026",
   minNisn: 16000,
   maxNisn: 16999,
   teacherAccountName: "SMA Santa Maria Surabaya",
@@ -73,7 +73,7 @@ const INITIAL_CURRICULUM = {
                   "x= 3+3 V x=3-3",
                   "x= 2+2 V 2-2"
                 ],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "x²-8x-20=0, tentukan x",
@@ -83,7 +83,7 @@ const INITIAL_CURRICULUM = {
                   "x=-3 V x=7",
                   "x=3 V x=-7"
                 ],
-                answerIndex: 4
+                answerIndex: 3
               },
               {
                 q: "2x²+10x-8=0, tentukan x",
@@ -93,7 +93,7 @@ const INITIAL_CURRICULUM = {
                   "x= -2/5 + √2/41 V -2/5 - √2/41",
                   "x= -5/2 + √41/2 V -5/2 - √41/2"
                 ],
-                answerIndex: 4
+                answerIndex: 3
               },
               {
                 q: "3x²-30x=0, tentukan x",
@@ -103,7 +103,7 @@ const INITIAL_CURRICULUM = {
                   "x= 15 V x=5",
                   "x= -15 V x=5"
                 ],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "5x²-50x=0, tentukan x",
@@ -113,7 +113,7 @@ const INITIAL_CURRICULUM = {
                   "x= 5 V x= 20",
                   "x=-5 V x=20"
                 ],
-                answerIndex: 1
+                answerIndex: 0
               },
               {
                 q: "4x²-16x=0, tentukan x",
@@ -123,7 +123,7 @@ const INITIAL_CURRICULUM = {
                   "x=0 V x=-4",
                   "x=0 V x=4"
                 ],
-                answerIndex: 4
+                answerIndex: 3
               },
               {
                 q: "7x² -25x=0, tentukan x",
@@ -133,7 +133,7 @@ const INITIAL_CURRICULUM = {
                   "x=0 V x=25/7",
                   "x=-8 V x=5"
                 ],
-                answerIndex: 3
+                answerIndex: 2
               },
               {
                 q: "10x²-45x =0, tentukan x",
@@ -143,7 +143,7 @@ const INITIAL_CURRICULUM = {
                   "x=5 V x= 25",
                   "x=-5 V x=-25"
                 ],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "47x²-25x=0, tentukan x",
@@ -153,7 +153,7 @@ const INITIAL_CURRICULUM = {
                   "x=0 V x=-47/25",
                   "x=19 V x=-8"
                 ],
-                answerIndex: 1
+                answerIndex: 0
               },
               {
                 q: "35x²-15x=0, tentukan x",
@@ -163,7 +163,7 @@ const INITIAL_CURRICULUM = {
                   "x=0 V x=3/7",
                   "x=0 V x=-3/7"
                 ],
-                answerIndex: 3
+                answerIndex: 2
               }
             ]
           }
@@ -188,52 +188,52 @@ const INITIAL_CURRICULUM = {
               {
                 q: "Sebuah mobil bergerak dengan data kecepatan seperti pada tabel berikut:\nWaktu (s): 0, 2, 4, 6\nKecepatan (m/s): 5, 9, 13, 17\nBerapakah percepatan mobil tersebut?",
                 options: ["1 m/s²", "2 m/s²", "3 m/s²", "4 m/s²"],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "Sebuah kereta menempuh jarak 1.500 m dalam waktu 5 menit. Kecepatan rata-rata kereta tersebut adalah...",
                 options: ["3 m/s", "5 m/s", "6 m/s", "8 m/s"],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "Perhatikan data berikut:\nKecepatan Awal = 2 m/s, Percepatan = 2 m/s², Waktu = 4 s.\nBerapa jarak yang ditempuh mobil selama 4 detik?",
                 options: ["16 m", "20 m", "24 m", "28 m"],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "Sebuah benda bergerak dengan kecepatan awal 5 m/s dan mengalami percepatan tetap sebesar 3 m/s² selama 4 sekon. Jarak yang ditempuh benda tersebut adalah...",
                 options: ["32 m", "36 m", "40 m", "44 m"],
-                answerIndex: 4
+                answerIndex: 3
               },
               {
                 q: "Sebuah kereta bergerak dengan kecepatan 25 m/s. Kereta kemudian mengalami perlambatan tetap sebesar 5 m/s² hingga berhenti. Jarak yang ditempuh kereta saat mulai mengerem hingga berhenti adalah...",
                 options: ["50,1 m", "55,5 m", "62,5 m", "75,9 m"],
-                answerIndex: 3
+                answerIndex: 2
               },
               {
                 q: "Sebuah kendaraan bergerak dengan kecepatan awal 10 m/s dan mengalami percepatan tetap sebesar 2 m/s². Jika kendaraan menempuh jarak 96 meter, kecepatan akhirnya adalah...",
                 options: ["18 m/s", "22 m/s", "20 m/s", "24 m/s"],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "Seorang anak bergerak 30 m ke Timur kemudian 40 m ke utara. Hitunglah perpindahan anak itu!",
                 options: ["40 m", "300 m", "50 m", "1600 m"],
-                answerIndex: 3
+                answerIndex: 2
               },
               {
                 q: "Seorang anak bergerak ke barat sejauh 180 meter kemudian ke utara sejauh 80 meter. Kemudian ia bergerak kembali sejauh 120 meter ke arah timur. Hitung perpindahan anak itu!",
                 options: ["100 m", "300 m", "1.000 m", "10.000 m"],
-                answerIndex: 1
+                answerIndex: 0
               },
               {
                 q: "Seorang anak bergerak ke barat sejauh 200 meter kemudian ke utara sejauh 120 meter. Kemudian ia bergerak kembali ke timur sejauh 195 meter. Hitunglah perpindahan anak tersebut!",
                 options: ["120,1 m", "122,5 m", "120,5 m", "129,9 m"],
-                answerIndex: 1
+                answerIndex: 0
               },
               {
                 q: "Sebuah pesawat awalnya diam di landasan pacu. Pesawat dipercepat hingga mencapai kecepatan 70 m/s setelah menempuh jarak 2.000 meter. Berapakah percepatan pesawat saat take-off?",
                 options: ["0,82 m/s²", "1,02 m/s²", "1,23 m/s²", "1,45 m/s²"],
-                answerIndex: 3
+                answerIndex: 2
               }
             ]
           }
@@ -258,22 +258,22 @@ const INITIAL_CURRICULUM = {
               {
                 q: "Unsur yang cenderung melepaskan elektron untuk mencapai kestabilan adalah ...",
                 options: ["Nonlogam", "Gas mulia", "Logam", "Halogen"],
-                answerIndex: 3
+                answerIndex: 2
               },
               {
                 q: "Unsur natrium (Na) memiliki nomor atom 11. Konfigurasi elektronnya adalah ...",
                 options: ["2, 8, 1", "2, 7, 2", "2, 8, 2", "2, 6, 3"],
-                answerIndex: 1
+                answerIndex: 0
               },
               {
                 q: "Dalam satu golongan dari atas ke bawah, jari-jari atom secara umum akan ...",
                 options: ["Semakin kecil", "Semakin besar", "Tetap", "Hilang"],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "Unsur kalsium (Ca) memiliki nomor atom 20. Jumlah elektron valensi unsur tersebut adalah ...",
                 options: ["1", "2", "3", "6"],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "Jika suatu atom memiliki konfigurasi elektron 2, 8, 7, maka unsur tersebut terletak pada ...",
@@ -283,32 +283,32 @@ const INITIAL_CURRICULUM = {
                   "Golongan VIIIA, periode 2",
                   "Golongan IIA, periode 3"
                 ],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "Dalam tabel periodik, unsur-unsur golongan IA disebut ...",
                 options: ["Halogen", "Gas mulia", "Logam alkali", "Logam alkali tanah"],
-                answerIndex: 3
+                answerIndex: 2
               },
               {
                 q: "Unsur dengan nomor atom 13 memiliki konfigurasi elektron ...",
                 options: ["2, 8, 3", "2, 7, 4", "2, 8, 2", "2, 6, 5"],
-                answerIndex: 1
+                answerIndex: 0
               },
               {
                 q: "Senyawa yang terbentuk dari ikatan antara ion Ca²⁺ dan Cl⁻ adalah ...",
                 options: ["CaCl", "CaCl₂", "Ca₂Cl", "Ca₂Cl₂"],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "Aturan oktet menyatakan bahwa atom cenderung mencapai kestabilan dengan memiliki ... elektron pada kulit terluarnya.",
                 options: ["4", "6", "8", "10"],
-                answerIndex: 3
+                answerIndex: 2
               },
               {
                 q: "Di antara senyawa berikut, manakah yang atom pusatnya memenuhi aturan oktet?",
                 options: ["BeCl₂", "BF₃", "CH₄", "H₂"],
-                answerIndex: 3
+                answerIndex: 2
               }
             ]
           }
@@ -333,52 +333,52 @@ const INITIAL_CURRICULUM = {
               {
                 q: "Kumpulan benang-benang halus yang membentuk tubuh jamur disebut ...",
                 options: ["Spora", "Hifa", "Miselium", "Rizoid"],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "Jamur yang berkembang biak dengan cara membentuk tunas (budding) adalah ...",
                 options: ["Rhizopus", "Saccharomyces cerevisiae", "Penicillium", "Aspergillus"],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "Jamur Rhizopus stolonifer termasuk ke dalam kelompok ...",
                 options: ["Zygomycota", "Ascomycota", "Basidiomycota", "Deuteromycota"],
-                answerIndex: 1
+                answerIndex: 0
               },
               {
                 q: "Jamur yang hidup dengan mengambil nutrisi dari organisme mati disebut ...",
                 options: ["Parasit", "Autotrof", "Saprofit", "Mutualisme"],
-                answerIndex: 3
+                answerIndex: 2
               },
               {
                 q: "Hubungan simbiosis antara jamur dan akar tumbuhan yang saling menguntungkan disebut ...",
                 options: ["Lichen", "Mikoriza", "Parasitisme", "Fermentasi"],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "Bagian tubuh jamur yang berfungsi menyerap nutrisi dari substrat adalah ...",
                 options: ["Spora", "Hifa", "Tudung", "Lamela"],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "Jamur yang dimanfaatkan dalam pembuatan oncom merah adalah ...",
                 options: ["Neurospora crassa", "Rhizopus stolonifer", "Saccharomyces cerevisiae", "Amanita phalloides"],
-                answerIndex: 1
+                answerIndex: 0
               },
               {
                 q: "Alat reproduksi seksual pada jamur Ascomycota yang menghasilkan askospora disebut ...",
                 options: ["Basidium", "Sporangium", "Askus", "Konidium"],
-                answerIndex: 3
+                answerIndex: 2
               },
               {
                 q: "Jamur yang tidak diketahui reproduksi seksualnya dalam klasifikasi lama dimasukkan ke dalam kelompok ...",
                 options: ["Zygomycota", "Ascomycota", "Basidiomycota", "Deuteromycota"],
-                answerIndex: 4
+                answerIndex: 3
               },
               {
                 q: "Jamur tidak dapat digolongkan sebagai tumbuhan karena ...",
                 options: ["Memiliki dinding sel", "Berkembang biak dengan spora", "Tidak memiliki klorofil", "Memiliki membran sel"],
-                answerIndex: 3
+                answerIndex: 2
               }
             ]
           }
@@ -403,52 +403,52 @@ const INITIAL_CURRICULUM = {
               {
                 q: "Apa kepanjangan dari IPO?",
                 options: ["Input, Process, Output", "Internet, Program, Online", "Input, Program, Operation", "Information, Process, Output"],
-                answerIndex: 1
+                answerIndex: 0
               },
               {
                 q: "Apa fungsi perangkat input?",
                 options: ["Menampilkan hasil pengolahan data", "Memasukkan data atau perintah ke komputer", "Menyimpan data secara permanen", "Mengolah data menjadi informasi"],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "Ubahlah 15₁₀ menjadi bilangan biner!",
                 options: ["1010₂", "1100₂", "1111₂", "1001₂"],
-                answerIndex: 3
+                answerIndex: 2
               },
               {
                 q: "Ubahlah 20₁₀ menjadi bilangan biner!",
                 options: ["10100₂", "11000₂", "10010₂", "11100₂"],
-                answerIndex: 1
+                answerIndex: 0
               },
               {
                 q: "Hasil dari 101₂ − 011₂ adalah ....",
                 options: ["001₂", "010₂", "011₂", "100₂"],
-                answerIndex: 2
+                answerIndex: 1
               },
               {
                 q: "Hasil dari 10₂ × 10₂ adalah ....",
                 options: ["10₂", "11₂", "100₂", "110₂"],
-                answerIndex: 3
+                answerIndex: 2
               },
               {
                 q: "Apa fungsi RAM pada komputer?",
                 options: ["Menyimpan data sementara saat komputer bekerja", "Menampilkan gambar pada layar", "Mencetak dokumen", "Memasukkan suara ke komputer"],
-                answerIndex: 1
+                answerIndex: 0
               },
               {
                 q: "Ubahlah 1010₂ menjadi bilangan desimal!",
                 options: ["8₁₀", "9₁₀", "10₁₀", "12₁₀"],
-                answerIndex: 3
+                answerIndex: 2
               },
               {
                 q: "Hasil dari 110₂ + 010₂ adalah ....",
                 options: ["100₂", "101₂", "110₂", "1000₂"],
-                answerIndex: 4
+                answerIndex: 3
               },
               {
                 q: "Hasil dari 110₂ ÷ 10₂ adalah ....",
                 options: ["10₂", "11₂", "100₂", "101₂"],
-                answerIndex: 2
+                answerIndex: 1
               }
             ]
           }
@@ -561,7 +561,7 @@ const INITIAL_CURRICULUM = {
               "Bab Trigonometri",
               "Perbandingan, identitas, dan aturan trigonometri.",
               "assets/kelas11/mattlxi.pdf",
-              "https://serviora-labb.netlify.app/",
+              "https://digiquest.netlify.app/",
               "",
               [1, 2, 2, 2, 2, 2, 1, 1, 3, 3]
             ),
@@ -761,7 +761,7 @@ const INITIAL_CURRICULUM = {
             "Bab SISTEM KOORDINASI",
             "Sistem saraf, indra, dan endokrin.",
             "assets/kelas11/biologixi.pdf",
-            "https://serviora-labb.netlify.app/",
+            "https://digiquest.netlify.app/",
             "",
             [2, 1, 0, 3, 2, 1, 0, 3, 2, 1]
           ),
@@ -883,7 +883,7 @@ const INITIAL_CURRICULUM = {
             "Bab Fluida",
             "Fluida statis dan fluida dinamis.",
             "assets/kelas11/fisikaxi.pdf",
-            "https://serviora-labb.netlify.app/",
+            "https://digiquest.netlify.app/",
             "",
             [1, 3, 2, 0, 1, 3, 2, 0, 1, 3]
           ),
@@ -1124,7 +1124,7 @@ const INITIAL_CURRICULUM = {
               "Bab Indeks Harga",
               "Konsep dan perhitungan indeks harga.",
               "assets/kelas11/ekonomixi.pdf",
-              "https://serviora-labb.netlify.app/",
+              "https://digiquest.netlify.app/",
               "",
               [2, 4, 1, 2, 2, 2, 1, 2, 2, 2]
             ),
